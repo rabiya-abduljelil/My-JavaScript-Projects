@@ -1,0 +1,33 @@
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.details {
+    display: none;
+    margin-top: 15px;
+    padding: 40px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+}
+
+.details.show {
+    display: block;
+}
+
+.More {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+.close {
+    position: absolute;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+}
